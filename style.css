@@ -1,0 +1,33 @@
+body{
+    background-color: #49516F;
+}
+/* Type Selector */
+h1{
+    color: #00ff00;
+    background-color: #496F5D;
+}
+p ,h2{
+    color: #ff0000;
+    background-color: #B5446E;
+}
+p ,h3{
+    color: #BBC8CA;
+     background-color: #AAFAC8;
+}
+p ,h4{
+    color: #92DCE5;
+    background-color: #52DEE5;
+}
+p ,span ,a{
+    color: #F4F4F4;
+    background-color: #F6E4F6;
+}
+/* Child Selector */
+li> a{
+    color: #964B00;
+    background-color: #9C7178;
+}
+p> span> a{
+    color: #F4F4F4;
+    background-color: #F6E4F6;
+}
